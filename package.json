@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "description": "Node.js Internship Offer Letter generator (2 pages) with output page and edit screen",
+  "license": "MIT",
+  "main": "server.js",
+  "name": "internship-offer-letter",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
